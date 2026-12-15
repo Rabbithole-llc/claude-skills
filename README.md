@@ -48,4 +48,4 @@ Or copy any skill folder into `~/.claude/skills/` yourself.
 
 ---
 
-Made by Austin White · Rabbithole Labs
+Made by Austin White · [Rabbithole AI](https://rabbithole.pro) (San Juan, Puerto Rico)
