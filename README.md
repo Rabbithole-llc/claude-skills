@@ -48,4 +48,10 @@ Or copy any skill folder into `~/.claude/skills/` yourself.
 
 ---
 
+## Companion Hosted MCP Plugin (Social Media & Instagram DMs)
+
+Looking to let Claude schedule posts across 21 social networks or run official-API Instagram DM automations directly? Install **[Postkey for Claude](https://github.com/Rabbithole-llc/postkey-claude-plugin)** ([Claude setup guide](https://postkey.pro/ai-agents/claude) · [MCP docs](https://postkey.pro/docs/mcp) · [Nonprofit & student discounts](https://postkey.pro/for/nonprofits)).
+
+---
+
 Made by Austin White · [Rabbithole AI](https://rabbithole.pro) (San Juan, Puerto Rico)
